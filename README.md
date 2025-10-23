@@ -28,9 +28,12 @@ Aplikasi ini memudahkan admin gudang dalam melakukan pendataan sayur, pemantauan
 ## 🖼️ Tampilan Aplikasi
 
 <p align="center">
-  <img src="images/login_screen.png" alt="Login Screen" width="30%">
-  <img src="images/home_screen.png" alt="Home Screen" width="30%">
-  <img src="images/data_barang.png" alt="Data Barang Screen" width="30%">
+  <img src="img/login.jpg" alt="Login Screen" width="30%">
+  <img src="img/home.jpg" alt="Home Screen" width="30%">
+  <img src="img/data barang.jpg" alt="Data Barang Screen" width="30%">
+   <img src="img/kategori.jpg" alt="Kategori Screen" width="30%">
+   <img src="img/inbox.jpg" alt="Inbox Screen" width="30%">
+   <img src="img/riwayat.jpg" alt="Riwayat Screen" width="30%">
 </p>
 
 <p align="center"><em>Tampilan antarmuka utama LukyFresh Vegetables</em></p>
