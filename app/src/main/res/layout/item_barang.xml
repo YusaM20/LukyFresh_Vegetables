@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvNamaSayur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nama_sayur"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppinsbold"
+            android:textStyle="bold"
+            android:textColor="@color/black" />
+
+        <!-- Kategori -->
+        <TextView
+            android:id="@+id/tvKategoriSayur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/kategori_sayur"
+            android:fontFamily="@font/poppinsbold"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:paddingTop="12dp"/>
+
+        <!-- Harga -->
+        <TextView
+            android:id="@+id/tvHargaSayur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/harga_sayur"
+            android:fontFamily="@font/poppinsbold"
+            android:textSize="14sp"
+            android:textColor="@color/sekunder"
+            android:paddingTop="12dp"/>
+
+        <!-- Tanggal -->
+        <TextView
+            android:id="@+id/tvTanggal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/taggal"
+            android:fontFamily="@font/poppinsbold"
+            android:paddingTop="12dp"/>
+
+
+        <TextView
+            android:id="@+id/tvJumlahBarang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jumlah/Kg: 0"
+            android:fontFamily="@font/poppinsbold"
+            android:textStyle="bold"
+            android:paddingTop="14dp" />
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <ImageButton
+                android:id="@+id/btn_edit"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_edit"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Edit Barang"
+                app:tint="@color/black" />
+
+            <ImageButton
+                android:id="@+id/btn_hapus"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_delete"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Hapus Barang"
+                android:layout_marginStart="12dp"
+                app:tint="@color/lupa" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

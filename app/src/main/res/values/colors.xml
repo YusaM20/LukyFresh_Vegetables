@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#141414</color>
+    <color name="white">#E8FFD7</color>
+    <color name="primary">#93DA97</color>
+    <color name="sekunder">#36523B</color>
+    <color name="lupa">#E62B2B</color>
+    <color name="hijau">#1B8720</color>
+
+    <color name="purple_200">#1D8320</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+
+    <color name="grey">#999595</color>
+    <color name="line">#D9D9D9</color>
+    <color name="biru">#5AA5FF</color>
+    <color name="ijo">#066E6E</color>
+    <color name="maroon">#ED5E2B</color>
+    <color name="merah">#FE5353</color>
+    <color name="kuning">#D38103</color>
+
+    <color name="hijau_tua">#05B60E</color>
+    <color name="abu_muda">#DDDDDD</color>
+    <color name="putih">#FFFFFF</color>
+
+</resources>

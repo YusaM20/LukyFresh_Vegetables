@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">LukyFresh</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    //login register
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="reset_pass">Reset Password</string>
+    <string name="User">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Konfirmasi Password</string>
+    <string name="reset_password">Reset Password</string>
+    >
+    <string name="hint_new_password">Masukkan Password Baru Anda</string>
+    >
+    <string name="btn_reset">Reset</string>
+    <string name="name">Nama</string>
+    <string name="email">Email</string>
+    <string name="hint_user">Masukkan Username Anda</string>
+    <string name="hint_password">Masukkan Password Anda</string>
+    <string name="lupa_pass">Lupa Password ?</string>
+    <string name="btn_login">Masuk</string>
+    <string name="tv_regis">Belum Punya Akun ?</string>
+    <string name="btn_login_register">Daftar Disini</string>
+    <string name="regis">Register</string>
+    <string name="hint_name">Masukkan Nama Anda</string>
+    <string name="hint_email">Masukkan Email Anda</string>
+    <string name="btn_regis">Daftar</string>
+    <string name="tv_register">Sudah Punya Akun ?</string>
+    <string name="btn_register">Masuk Disini</string>
+    <string name="snack_regis">Register Berhasil, Silahkan Login</string>
+    <string name="snack_regis_gagal">Register Gagal !!!\nSilahkan Isi Data Register Terlebih Dahulu !</string>
+    <string name="snack_login">Login Berhasil!!!</string>
+    <string name="snack_login_gagal">Login Gagal !!!\nSilahkan cek username/password Anda !</string>
+    <string name="tombol_kembali">Tombol Kembali</string>
+    <string name="atau_masuk">Atau masuk dengan</string>
+
+    // Home
+    <string name="welcome">Selamat Datang !</string>
+    <string name="btn_data">Data barang</string>
+    <string name="btn_kate">Kategori</string>
+    <string name="btn_order">Pemesanan</string>
+    <string name="btn_exit">Keluar</string>
+    <string name="btn_pandu">Panduan</string>
+    <string name="log_desc">Apakah Anda ingin keluar dari aplikasi ?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    //Profile
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="head_profile">Informasi Profil</string>
+    <string name="ex_user">Jibon Yuanditra</string>
+    <string name="ex_email">jibonyuand57@gmail.com</string>
+    <string name="phone">Nomor Telepon</string>
+    <string name="ex_phone">0812345678</string>
+    <string name="title_activity_bottom_navigation">BottomNavigationActivity</string>
+
+    //dataBarang
+    <string name="Data">Data Barang</string>
+    <string name="nama_sayur">Nama Sayur</string>
+    <string name="kategori_sayur">Kategori Sayur</string>
+    <string name="harga_sayur">Harga Sayur</string>
+    <string name="taggal">Tanggal Masuk</string>
+    <string name="masuk_sayur">Masukan Sayuran </string>
+
+    //KategoriBarang
+    <string name="kategor">Kategori Barang</string>
+
+    //PesananBarang
+    <string name="pesan">Pesanan</string>
+    <string name="pesanan">Daftar Pesanan</string>
+
+    //pengiriman
+    <string name="pengirim">Antrian Pengiriman</string>
+
+    //Inbox
+    <string name="inbox">Inbox Pengiriman</string>
+
+    //Panduan
+    <string name="header">Panduan Penggunaan Aplikasi Lukyfresh Vegetables</string>
+    <string name="conten1">Aplikasi pengelolaan data sayur dan antrian pemesaan di gudang dengan menerapkan algoritma FIFO (First In First Out). Berikut langkah-langkah penggunaannya:</string>
+    <string name="no1">1. Masuk ke menu Data Barang untuk menambahkan data sayur yang baru datang ke gudang.</string>
+    <string name="no2">2. Gunakan menu Kategori untuk melihat kategori dari sayuran an juga stok sayurannya tersebut.</string>
+    <string name="no3">3. Masuk ke menu Pesanan untuk memasukan pesanan berdasarkan urutan pertama masuk.</string>
+    <string name="no4">4. Cek profil kamu di menu Profil untuk megedit userame,foto,nomor telepon, dan email.</string>
+    <string name="no5">5. Menu riwayat untuk melihat riwayat barang atau pesanan keluar berdasarkan tanggal dan stats akhir dari pesananya.</string>
+    <string name="alert">️ ⚠ Catatan:\nPastikan selalu masukan data barang atau sayur secara benar dan hati hati ketika ingin menghapus riwayat pesanan!.</string>
+</resources>
+

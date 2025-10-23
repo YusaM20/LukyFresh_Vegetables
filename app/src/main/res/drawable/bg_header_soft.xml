@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#E8F5E9"/> <!-- hijau muda lembut -->
+    <corners android:radius="0dp"/>
+    <padding android:left="8dp" android:right="8dp" android:top="8dp" android:bottom="8dp"/>
+</shape>

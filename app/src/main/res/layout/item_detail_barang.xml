@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kategori"
+            android:fontFamily="@font/poppinsbold"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="6dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerKategoriDetail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_spinner_selector"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Barang/Kg"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppinsbold"
+            android:textSize="16sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="6dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBarangDetail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_spinner_selector"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+
+        <TextView
+            android:id="@+id/tvHargaDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Harga: Rp-"
+            android:fontFamily="@font/poppinsbold"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvStokDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stok: -"
+            android:fontFamily="@font/poppinsbold"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+
+
+        <EditText
+            android:id="@+id/etJumlahDetail"
+            android:hint="Masukkan jumlah"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:background="@drawable/bg_edittext"
+            android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
