@@ -1,7 +1,7 @@
 # 🥦 LukyFresh Vegetables
 
 <p align="center">
-  <img src="images/banner.png" alt="LukyFresh Vegetables Banner" width="80%">
+  <img src="app/src/main/res/drawable/logo.png" alt="LukyFresh Vegetables Banner" width="40%">
 </p>
 
 **LukyFresh Vegetables** adalah aplikasi Android yang dirancang untuk membantu pengelolaan data gudang sayur dengan menerapkan **algoritma FIFO (First In First Out)**.  
